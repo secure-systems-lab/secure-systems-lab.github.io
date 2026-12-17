@@ -245,18 +245,6 @@ people:
         since: 2025
         photo: "/img/people/mayank_gite.jpg"
         interests: "System security, Operating systems"
-    
-    - &uk_jang
-        name: "Uk (Jake) Jang"
-        anchor: uk_jang
-        internal: true
-        role: "Research Assistant"
-        since: 2026
-        photo: "/img/people/uk-jang.png"
-        interests: "Operating systems, Cybersecurity"
-        publications:
-            - name: "SCORED 2026"
-              link: "/papers/sahay_sbomit_scored_2026.pdf"
 
     - &sean_kim
         name: "Sihoon (Sean) Kim"
@@ -349,7 +337,6 @@ people:
       anchor: otherstudents
       people:
         - *sean_kim
-        - *uk_jang
         - *pratham_hegde
         - *shounak_ghosh
         - *mayank_gite
@@ -438,6 +425,18 @@ alumni:
         deployments: Led development and hack-a-thons for the <a href="https://github.com/SensibilityTestbed">Sensibility Testbed</a>
 
 ############### Previous Staff ##################
+
+    - &uk_jang
+        name: "Uk (Jake) Jang"
+        anchor: uk_jang
+        internal: true
+        role: "Research Assistant"
+        since: 2026
+        photo: "/img/people/uk-jang.png"
+        interests: "Operating systems, Cybersecurity"
+        publications:
+            - name: "SCORED 2026"
+              link: "/papers/sahay_sbomit_scored_2026.pdf"
 
     - &vlad_diaz
             name: "Vladimir Diaz"
@@ -802,6 +801,7 @@ alumni:
     - type: "Staff"
       anchor: staff
       people:
+        - *uk_jang
         - *lukas_puhringer
         - *lois_delong
         - *sebastien_awwad
